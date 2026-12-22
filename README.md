@@ -1,6 +1,6 @@
 # Soni Reddy
 
-**Student @ UF** · Building AI-powered games and web apps.
+**Student @ UF** ('28) · Building AI-powered games and web apps.
 
 ---
 

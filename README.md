@@ -1,6 +1,6 @@
 # Soni Reddy
 
-**Student @ University of Florida** · I build games and websites that people can use.
+**Student @ UF** · I build interactive products end to end, from on-device AI in Unity to live websites for real organizations.
 
 ---
 

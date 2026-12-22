@@ -8,8 +8,17 @@
 
 | Project | About | Demo | Code |
 |---|---|---|---|
-| **[The Mirror](https://github.com/jordanthelot/IntrotoSWEGroupProject)** | Unity platformer that prompts players to reflect on social media habits (team of 4). I added on-device emotion-aware question selection with a RoBERTa classifier and cut time to play by an estimated **92%** for returning players (about 6 s to 0.5 s). **95** automated gameplay and logic checks passing. | coming soon | [code](https://github.com/jordanthelot/IntrotoSWEGroupProject) |
+| **[The Mirror](https://github.com/jordanthelot/IntrotoSWEGroupProject)** | Unity platformer that prompts players to reflect on social media habits (team of 4). I built on-device emotion-aware question selection with a RoBERTa classifier and cut time to play. | coming soon | [code](https://github.com/jordanthelot/IntrotoSWEGroupProject) |
 | **[Hearts for Henna at UF](https://github.com/sonireddy55/HeartsforHenna)** | Website for a UF service organization: events, volunteer sign-ups, officers and gallery. Plain HTML, CSS and JavaScript with **no build step or dependencies**; all editable content lives in one file, hosted on GitHub Pages with a custom domain. | [demo](http://heartsforhenna.org) | [code](https://github.com/sonireddy55/HeartsforHenna) |
+
+### The Mirror: my work in numbers
+
+| Result | Measured |
+|---|---|
+| **92%** faster time to play | About 6 s to 0.5 s for returning players (estimate) |
+| **75%** smaller AI model | 499 MB to 125 MB with 8-bit quantization, same tone result on 60 of 60 test sentences |
+| **~21 ms** per answer | 28-label emotion classifier running on-device, timed in the Unity editor on an M5 Mac |
+| **95** automated checks passing | Movement, respawn, saving, personalization and admin logic |
 
 ## Stack
 

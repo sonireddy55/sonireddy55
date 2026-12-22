@@ -4,7 +4,7 @@
 
 ---
 
-## Flagship projects
+## Projects
 
 | Project | About | Demo | Code |
 |---|---|---|---|

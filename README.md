@@ -1,6 +1,6 @@
 # Soni Reddy
 
-**Student @ UF** · I build interactive products end to end, from on-device AI in Unity to live websites for real organizations.
+**Student @ UF** · I build interactive products end to end, from on-device AI in Unity to a website for a UF student organization.
 
 ---
 

@@ -18,7 +18,9 @@
 | **92%** faster time to play | About 6 s to 0.5 s for returning players (estimate) |
 | **75%** smaller AI model | 499 MB to 125 MB with 8-bit quantization, same tone result on 60 of 60 test sentences |
 | **~21 ms** per answer | 28-label emotion classifier running on-device, timed in the Unity editor on an M5 Mac |
-| **95** automated checks passing | Movement, respawn, saving, personalization and admin logic |
+| **110** automated checks passing | Movement, respawn, saving, personalization and admin logic |
+
+[How these were measured](https://github.com/jordanthelot/IntrotoSWEGroupProject/blob/main/ML/MEASUREMENTS.md)
 
 ## Stack
 

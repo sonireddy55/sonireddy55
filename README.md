@@ -8,7 +8,7 @@
 
 | Project | About | Skills & Tools | Demo | Code |
 |---|---|---|---|---|
-| **[The Mirror](https://github.com/jordanthelot/IntrotoSWEGroupProject)** | Unity platformer that prompts players to reflect on social media habits (team of 4). I built on-device emotion-aware question selection with a RoBERTa classifier and cut time to play. | `C#` `Unity` `On-device AI` `Hugging Face` `RoBERTa` `ONNX` `Model quantization` `Docker` `Cloud Save` `Authentication` | [demo](https://github.com/sonireddy55/sonireddy55/blob/main/mirror-demo.mp4) | [code](https://github.com/jordanthelot/IntrotoSWEGroupProject) |
+| **[The Mirror](https://github.com/jordanthelot/IntrotoSWEGroupProject)** | Unity platformer that prompts players to reflect on social media habits (team of 4). I built on-device emotion-aware question selection with a RoBERTa classifier and cut time to play. | `C#` `Unity` `On-device AI` `Hugging Face` `RoBERTa` `ONNX` `Model quantization` `Docker` `Cloud Save` `Authentication` | [demo](https://sonireddy55.github.io/sonireddy55/mirror-demo.mp4) | [code](https://github.com/jordanthelot/IntrotoSWEGroupProject) |
 | **[Hearts for Henna at UF](https://github.com/sonireddy55/HeartsforHenna)** | Website for a UF service organization: events, volunteer sign-ups, officers and gallery. Plain HTML, CSS and JavaScript with **no build step or dependencies**; all editable content lives in one file, hosted on GitHub Pages with a custom domain. | `JavaScript` `HTML` `CSS` `Responsive design` `Accessibility` `SEO` `GitHub Pages` `Custom domain` | [demo](http://heartsforhenna.org) | [code](https://github.com/sonireddy55/HeartsforHenna) |
 
 ### The Mirror: my work in numbers

@@ -22,4 +22,4 @@
 
 ## Stack
 
-`C#` · `Unity` · `Unity Authentication` · `Cloud Save` · `Unity Inference Engine` · `JavaScript` · `HTML` · `CSS` · `Git` · `GitHub Pages`
+`C#` · `Unity` · `Unity Authentication` · `Cloud Save` · `Unity Inference Engine` · `Hugging Face` · `Docker` · `JavaScript` · `HTML` · `CSS` · `Git` · `GitHub Pages`
